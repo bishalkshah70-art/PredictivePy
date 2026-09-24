@@ -1,2 +1,2 @@
 # Dog-vs-Cat-Classification
-CNN project for Dog vs Cat image classification
+cnn project for Dog vs Cat image classification
